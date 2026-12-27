@@ -37,8 +37,9 @@ springdoc:
 app:
   jwt:
     secret: ${JWT_SECRET}
-    access-expiration-ms: ${JWT_ACCESS_MS:900000}
-    refresh-expiration-ms: ${JWT_REFRESH_MS:604800000}
+    access-token-expiration-ms: ${JWT_ACCESS_MS:900000}
+    refresh-token-expiration-ms: ${JWT_REFRESH_MS:604800000}
+
   admin:
     full-name: ${ADMIN_FULL_NAME:Platform Administrator}
     email: ${ADMIN_EMAIL:admin@careerintel.ai}
