@@ -206,26 +206,13 @@ The goal is to make career preparation smarter, more organized, and more accessi
 
 ---
 
-## 👨‍💻 Developer
-
 **Karunakara K B**
 
 🎓 Computer Science & Engineering  
 💻 Aspiring Software Developer
 
 - 🌐 Live Project: [CareerIntel AI](https://careerintel-ai-platform-3.onrender.com/)
-- 🔗 GitHub: Add your GitHub profile
-- 💼 LinkedIn: Add your LinkedIn profile
 
----
-
-## 📄 License
-
-This project is developed for educational and portfolio purposes.
-
-Add a license file if you intend to distribute the source code publicly.
-
----
 
 <p align="center">
   <b>🚀 CareerIntel AI</b>
